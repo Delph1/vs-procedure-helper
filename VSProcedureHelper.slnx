@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="VSProcedureHelper.Core/VSProcedureHelper.Core.csproj" Id="cfc4d33b-c5de-4f45-a6be-438f059ce360" />
+  <Project Path="VSProcedureHelper.Extension/VSProcedureHelper.Extension.csproj" Id="444d26cc-dd89-44f6-b45f-5438e0423eca" />
+</Solution>
